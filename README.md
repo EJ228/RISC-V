@@ -3,7 +3,7 @@ A 32-bit RISC-V single-cycle CPU implemented in Verilog HDL, supporting a subset
 This project implements a 32-bit Single-Cycle RISC-V processor in Verilog HDL, based on the RV32I instruction set.
 The design executes one complete instruction per clock cycle, following a classical single-cycle datapath architecture.
 **Architecture**
- .Instruction Set: RV32I (subset)
+ .Instruction Set: RV32I (subset) 
  .Datapath Type: Single-Cycle
  .Clocking: Synchronous
  .Reset:  Asynchronous 
